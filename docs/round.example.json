@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "R-pilot-resume-001",
+  "owner": "codex",
+  "participants": ["codex", "reviewer"],
+  "task_state": "_轮次/R-pilot-resume-001/事项表.md",
+  "topics": ["_轮次/R-pilot-resume-001/话题.md"],
+  "closeout_profile": "baton_300",
+  "watch_files": [
+    "_轮次/R-pilot-resume-001/事项表.md",
+    "_轮次/R-pilot-resume-001/话题.md"
+  ]
+}

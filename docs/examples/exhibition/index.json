@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "rounds": [
+    {
+      "id": "exhibition-demo",
+      "state": "open",
+      "manifest": "round.json"
+    }
+  ]
+}

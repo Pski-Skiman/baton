@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "rounds": [
+    {
+      "id": "R-pilot-resume-001",
+      "state": "open",
+      "manifest": "_轮次/R-pilot-resume-001/round.json"
+    },
+    {
+      "id": "R-pilot-archived-001",
+      "state": "archived",
+      "manifest": "_轮次/R-pilot-archived-001/round.json"
+    }
+  ]
+}

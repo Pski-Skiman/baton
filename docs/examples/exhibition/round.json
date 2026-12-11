@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "exhibition-demo",
+  "owner": "writer",
+  "participants": ["writer", "reviewer"],
+  "task_state": "tasks.md",
+  "topics": ["topic.md"],
+  "closeout_profile": "task_conditions"
+}

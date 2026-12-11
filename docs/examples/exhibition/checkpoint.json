@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "party": "writer",
+  "round": "exhibition-demo",
+  "status": "complete",
+  "verified_state": "短文已交付，开放时间和地点已通过审查。",
+  "independent_work": "撰写方工作已完成。",
+  "next_action": "展览编辑可将短文排入预告页面。",
+  "waiting_for": "展览编辑确认页面排版。",
+  "limitations": "本轮验收范围为展览短文。",
+  "entry": "index.json",
+  "task_state": "tasks.md",
+  "handoff": "handoff.md",
+  "cursor": {
+    "file": "topic.md",
+    "id": "reviewer-exhibition-review"
+  },
+  "sha256": {
+    "index.json": "47229bd014e0e96c61b681d18f57cd1b945cbf05905d239d604a37022fae7c72",
+    "tasks.md": "01be07b7770990e873535b3d82bbc9407c8d642298367178cf9c1bed4d46d4f7",
+    "handoff.md": "d33aa207dc5c0c4225fa5fd2f4322eb95c03334fdfa0d2787a875aea6c893d0e",
+    "topic.md": "cfb23c6418fc54085627a52df7d92df45ca3a575eeaabde1bbba01abde0662a4"
+  }
+}
